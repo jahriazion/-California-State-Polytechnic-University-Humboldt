@@ -1,0 +1,6 @@
+Name: John
+Age: 20
+Height: 5.9
+Pi: 3.14159
+Grade: A
+Is student? 1

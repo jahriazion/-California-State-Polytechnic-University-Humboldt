@@ -1,0 +1,19 @@
+Jahria Zion
+CS 325 - Lab 3 - Problem 2
+
+create table Painter (
+  ptr_num   char(4) primary key,
+  ptr_lname varchar2(20) not null,
+  ptr_fname varchar2(20) not null,
+  ptr_dob   date,
+  ptr_dod   date
+);
+
+create table Painting (
+  painting_num   char(6) primary key,
+  painting_title varchar2(50) not null,
+  ptg_year       integer,
+  ptr_num        char(4) not null,
+  foreign key (ptr_num) references Painter(ptr_num)
+);
+

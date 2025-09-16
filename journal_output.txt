@@ -1,0 +1,9 @@
+Enter sentences (type 'quit' on a line by itself to finish):
+
+--- Journal contents ---
+dfsdsf
+fdsfd
+dsf
+dsfd
+sdf
+

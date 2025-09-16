@@ -1,0 +1,9 @@
+[Word by word]
+alpha
+bravo
+charlie
+
+[Line by line]
+alpha
+bravo
+charlie

@@ -1,0 +1,22 @@
+SQL> set pagesize 200
+SQL> set linesize 200
+SQL> 
+SQL> prompt === Selecting rows from mycars ===
+=== Selecting rows from mycars ===
+SQL> select car_id, make, model, year, category
+  2  from mycars
+  3  order by car_id;
+
+    CAR_ID MAKE                           MODEL                                YEAR CATEGORY                                                                                                            
+---------- ------------------------------ ------------------------------ ---------- --------------------                                                                                                
+         1 Infiniti                       Q70                                  2016 Sedan                                                                                                               
+         2 Nissan                         GT-R                                 2020 Sports                                                                                                              
+         3 Toyota                         Supra                                1998 Sports                                                                                                              
+         4 Honda                          Civic                                2019 Compact                                                                                                             
+         5 Ford                           F-150                                2022 Truck                                                                                                               
+         6 Chevrolet                      Tahoe                                2021 SUV                                                                                                                 
+
+6 rows selected.
+
+SQL> 
+SQL> spool off

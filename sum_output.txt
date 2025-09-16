@@ -1,0 +1,2 @@
+Enter a positive integer N: 10
+Sum of first 10 numbers = 55

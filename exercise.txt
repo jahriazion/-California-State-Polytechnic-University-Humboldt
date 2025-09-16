@@ -1,0 +1,7 @@
+Homework Exercise:
+Write a program that asks the user to enter their name, age, GPA (as a float), 
+and whether they are a student (true/false).
+
+Then print all of this information back to them using the correct C++ primitive data types.
+
+Save your file as exercise.cpp and run it to test.

@@ -1,0 +1,55 @@
+SQL> set pagesize 200
+SQL> set linesize 200
+SQL> 
+SQL> prompt === Lab 3: Jahria Zion ===
+=== Lab 3: Jahria Zion ===
+SQL> 
+SQL> -- At least ONE valid parts row (fits schema)
+SQL> insert into parts
+  2  values (10606, 'hammer', 50, 12.99, 'TOO', sysdate);
+
+1 row created.
+
+SQL> 
+SQL> -- At least THREE valid part_orders rows (FK -> parts.part_num)
+SQL> insert into part_orders
+  2  values ('333333', '33333333', 10604, sysdate, 2, 'G', 'F');
+
+1 row created.
+
+SQL> 
+SQL> insert into part_orders
+  2  values ('444444', '44444444', 10605, sysdate, 1, 'I', 'U');
+
+1 row created.
+
+SQL> 
+SQL> insert into part_orders
+  2  values ('555555', '55555555', 10606, sysdate, 5, 'B', 'P');
+
+1 row created.
+
+SQL> 
+SQL> -- Two SELECTs to show final contents
+SQL> select * from parts order by part_num;
+
+  PART_NUM PART_NAME                 QUANTITY_ON_HAND      PRICE LEV LAST_INSP                                                                                                                          
+---------- ------------------------- ---------------- ---------- --- ---------                                                                                                                          
+     10602 5/8 lug nut (ARG/BRA)                 1000        .02 00X 11-SEP-25                                                                                                                          
+     10603 hexagonal wrench                        13       9.99 XXX 15-AUG-21                                                                                                                          
+     10604 tire                                   287      39.99 MMM 11-SEP-25                                                                                                                          
+     10605 bubble gum                                     876.54                                                                                                                                        
+     10606 hammer                                  50      12.99 TOO 11-SEP-25                                                                                                                          
+
+SQL> select * from part_orders order by order_num;
+
+ORDER_ CUST_NUM   PART_NUM ORDER_DAT   QUANTITY O D                                                                                                                                                     
+------ -------- ---------- --------- ---------- - -                                                                                                                                                     
+111111 11111111      10603 11-SEP-25          3 B U                                                                                                                                                     
+222223 22222222      10604 01-SEP-20          4 I P                                                                                                                                                     
+333333 33333333      10604 11-SEP-25          2 G F                                                                                                                                                     
+444444 44444444      10605 11-SEP-25          1 I U                                                                                                                                                     
+555555 55555555      10606 11-SEP-25          5 B P                                                                                                                                                     
+
+SQL> 
+SQL> spool off
